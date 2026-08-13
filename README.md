@@ -5,7 +5,9 @@ A Telegram shop bot built with Python and Aiogram 3.
 ## Contact
 
 Telegram: @NickMiller2010
+
 WhatsApp: @NickMiller2010
+
 Email: nickmmiller@gmail.com
 
 YouTube for watching the test:
