@@ -8,6 +8,9 @@ Telegram: @NickMiller2010
 WhatsApp: @NickMiller2010
 Email: nickmmiller@gmail.com
 
+YouTube for watching the test:
+
+https://youtu.be/K6pkmOMN5MA?si=NzFrrwgvXVVZlIFs
 ## Features
 
 - Product categories
